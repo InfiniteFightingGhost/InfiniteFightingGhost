@@ -44,12 +44,14 @@ is an R&D preview, not production-proven software.
 I designed the database schema and data models and wrote most of the service
 layer.
 
-- ASP.NET Core controllers and services with per-user ownership checks.
 - EF Core + SQL Server: 17-entity schema, 29 migrations, check constraints,
   filtered indexes, paging with `AsNoTracking` / `AsSplitQuery`.
-- ASP.NET Core Identity bearer auth, DTO-based API surface, Swagger.
 - Workout, template, exercise, personal-record and measurement workflows,
   including e1RM, INOL and PR upsert logic.
+
+Controllers, DTOs, Identity wiring, the React frontend, the Python analytics
+service, the later analytics integration, and the test suite were built with AI
+agents under my direction. I can read and explain all of it.
 
 The repository is private. I can re-read the code and walk you through the
 domain model and request flow, or send a small scoped sample.
@@ -57,8 +59,7 @@ domain model and request flow, or send a small scoped sample.
 ## SK Hercules — campaign site for a real club
 
 Pro bono delivery for the SK Hercules weightlifting club in Bulgaria: a real
-stakeholder, a real deadline, content handed over to people who had never used
-GitHub. The closest thing I have to client work.
+stakeholder and a real deadline. The closest thing I have to client work.
 
 ## How I work
 
@@ -73,10 +74,11 @@ GitHub. The closest thing I have to client work.
 
 | Area | What I actually use |
 | :--- | :--- |
-| **Backend (hand-built)** | C#, ASP.NET Core, REST APIs, EF Core, SQL Server, Identity, DTOs, xUnit, Git, GitHub Actions |
+| **Backend (hand-built)** | C#, ASP.NET Core, EF Core, SQL Server, DTOs, xUnit, Git, GitHub Actions |
+| **Design** | Database schemas with read/write and peak-load in mind: indexes, constraints, paging |
 | **Systems (hand-built)** | Unsafe C#, pointers, `GCHandle`, `stackalloc`, bytecode VMs, compilers and assemblers, bytecode verification, FFI, BenchmarkDotNet, NativeAOT |
 | **Learning** | C: pointers, memory layout, manual allocation |
-| **Working knowledge** | Docker, PostgreSQL, OpenTelemetry, React/TypeScript, Python/FastAPI — mostly through AI-assisted projects; I integrate with these stacks but I do not sell myself as a frontend or ML specialist |
+| **Touched, not owned** | Docker, PostgreSQL, OpenTelemetry, React/TypeScript, Python/FastAPI — only through AI-assisted projects. I do not claim these as skills and do not sell myself as a frontend or ML developer |
 
 ## Other work, built with AI agents under my direction
 
