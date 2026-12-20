@@ -8,11 +8,11 @@
   <a href="https://www.nuget.org/packages/Raptor.VM"><img src="https://img.shields.io/badge/NuGet-Raptor.VM-0d1420?style=flat-square&logo=nuget&logoColor=6ce3c8" alt="NuGet"></a>
 </p>
 
-# C# / .NET backend developer
+# Andrean Bashkehayov — C# / .NET backend developer
 
 I am finishing 12th grade in Kazanlak, Bulgaria, and I am looking for paid
 backend work I can do remotely. I start a degree in Sofia in 2027. Until then I
-can give about 20 hours a week alongside school; from summer 2027, full time.
+can give 20–30 hours a week alongside school; from summer 2027, full time.
 
 I have no commercial experience yet, so every claim below is something you can
 check by reading or running the code.
@@ -92,7 +92,7 @@ stacks:
 
 ## What I am looking for
 
-- A junior or part-time backend role I can do remotely from Bulgaria: about 20
+- A junior or part-time backend role I can do remotely from Bulgaria: 20–30
   hours a week now, full time from summer 2027.
 - Or one well-defined piece of contract work: a bug fix, an API slice, a
   performance audit. €25/hour, minimum €150, quoted only after the scope and
@@ -102,7 +102,8 @@ stacks:
 
 ## Contact
 
-The fastest way to reach me is through GitHub:
-[**github.com/InfiniteFightingGhost**](https://github.com/InfiniteFightingGhost).
+**andreanbashkehayov@gmail.com**
+
+GitHub: [**github.com/InfiniteFightingGhost**](https://github.com/InfiniteFightingGhost).
 Tell me what is broken or what you need built, and I will tell you whether I
 can do it, how long it will take, and what it costs.
